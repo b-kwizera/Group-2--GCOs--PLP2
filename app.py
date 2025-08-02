@@ -9,6 +9,8 @@ from features.write_journal import write_journal
 from features.view_history import view_mood_history
 from features.view_insights import view_insights
 
+import utils.transport
+import utils.session
 def display_menu():
     print("\n=== Mood Tracker CLI ===")
     print("1. Log Today's Mood")
